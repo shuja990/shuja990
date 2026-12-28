@@ -10,6 +10,7 @@ I'm a technical lead and full-stack developer in Islamabad. I work mostly with T
 - **[LifePilot](https://github.com/shuja990/lifepilot-multiagent)** is a planning assistant made of several AI agents. It asks before it does anything real. [Open it](https://lifepilot-web.onrender.com)
 - **[Resume agent](https://github.com/shuja990/resume-generator)** writes a CV from your notes, and asks when it isn't sure instead of making things up.
 - **[Wallet portal](https://github.com/shuja990/badrgo-backend-engineer-task)** moves money without losing any, even when ten withdrawals arrive at once. NestJS and PostgreSQL.
+- **SmartFormBot** (private code) reads long web forms with Playwright, including questions that only appear after another answer.
 - **[PR Review](https://github.com/shuja990/pr-review-bot)** reads Bitbucket pull requests with Claude and comments on the lines that need work.
 
 Most of my day job is in private repositories.
