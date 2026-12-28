@@ -1,58 +1,19 @@
-# 👋 Hi, I’m Shuja Ali
+[![Shuja Ali. Seven years of public commits drawn as a seismograph.](banner.png)](https://shuja990.github.io)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shujaali7)  
-**Senior Full Stack Developer | AI Integration Specialist | 80+ Projects Delivered**
+I'm a technical lead and full-stack developer in Islamabad. I work mostly with TypeScript, React, Node.js and PostgreSQL or MongoDB, and I build a lot of payment and AI features.
 
----
+**[shuja990.github.io](https://shuja990.github.io)** has three of my projects running on the page. You're welcome to try to break them.
 
-## 🧠 About Me
+### Worth a look
 
-I'm a Full Stack Engineer with 5+ years of experience building scalable, production-ready applications using the MERN stack, Next.js, and AI/ML tools like OpenAI and Playwright.
+- **[domquake](https://github.com/shuja990/domquake)** shakes a web page and shows which Playwright locators fall over. [Try it in the browser](https://shuja990.github.io/domquake/) or `npm install -D domquake`.
+- **[LifePilot](https://github.com/shuja990/lifepilot-multiagent)** is a planning assistant made of several AI agents. It asks before it does anything real. [Open it](https://lifepilot-web.onrender.com)
+- **[Resume agent](https://github.com/shuja990/resume-generator)** writes a CV from your notes, and asks when it isn't sure instead of making things up.
+- **[Wallet portal](https://github.com/shuja990/badrgo-backend-engineer-task)** moves money without losing any, even when ten withdrawals arrive at once. NestJS and PostgreSQL.
+- **[PR Review](https://github.com/shuja990/pr-review-bot)** reads Bitbucket pull requests with Claude and comments on the lines that need work.
 
-My work spans fintech platforms, SaaS products, AI-powered content tools, and browser automation. I lead teams, write code, solve hard problems, and bring products to life—from MVP to scale.
+Most of my day job is in private repositories.
 
-> **Tech you can trust. AI that actually works. Code that ships.**
+### Get in touch
 
----
-
-## ⚙️ Tech Stack
-
-**Languages:** JavaScript · TypeScript · Python · HTML · CSS  
-**Frontend:** React.js · Next.js · TailwindCSS · Redux · Material UI · Shadcn  
-**Backend:** Node.js · Express.js · NestJS · WebSockets · REST · GraphQL  
-**Databases:** PostgreSQL · MongoDB · Firebase · Redis  
-**AI/Automation:** OpenAI · LangChain · Playwright · Puppeteer  
-**DevOps:** Docker · AWS (EC2/S3) · Vercel · Netlify · GitHub Actions  
-**Payments & APIs:** Stripe · PayPal · Plaid · Dwolla · Shopify · Google Maps  
-
----
-
-## 🔍 Notable Projects
-
-- **[Backdrop AI](https://backdrop-ai.devmations.com)** – AI-based image editing with generative fill & object removal  
-- **[Podcast AI](https://podcast-ai.devmations.com)** – Text-to-audio podcast creator using OpenAI  
-- **[FinanceFlow](https://securebank.devmations.com)** – Multi-account fintech dashboard with Plaid/Dwolla  
-- **[EventFlow](https://events.devmations.com)** – Event booking SaaS with Stripe integration  
-- **SmartFormBot** *(private)* – Playwright-based tool for automating web form logic with login, captchas, condition tracking
-
----
-
-## 🧠 GitHub Stats & Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shuja990&theme=radical&margin-w=5" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shuja990&layout=compact&theme=dracula" height="150" />
-</p>
-
----
-
-## 📬 Contact Me
-
-- 🌐 [Portfolio](https://shujaali.netlify.app)  
-- 💼 [LinkedIn](https://linkedin.com/in/shujaali7)  
-- 📧 shujaali1234@gmail.com  
-- 💬 WhatsApp: +92 302 513 3646
-
----
-
-*Always open to remote opportunities, collaborations, and building things that matter.*
+[shujaali1234@gmail.com](mailto:shujaali1234@gmail.com) · [LinkedIn](https://linkedin.com/in/shujaali7) · WhatsApp +92 302 513 3646
