@@ -1,17 +1,20 @@
-[![Shuja Ali. Seven years of public commits drawn as a seismograph.](banner.png)](https://shuja990.github.io)
+[![Shuja Ali. I build AI agents, payment systems and real-time web apps. Four agents research, one writes the plan, another checks it, then a person says yes.](banner.png)](https://shuja990.github.io)
 
-I'm a technical lead and full-stack developer in Islamabad. I work mostly with TypeScript, React, Node.js and PostgreSQL or MongoDB, and I build a lot of payment and AI features.
+I'm a technical lead and full-stack developer in Islamabad. I build AI agents, payment systems and real-time web apps, mostly with TypeScript, Next.js, Node.js and PostgreSQL or MongoDB.
 
-**[shuja990.github.io](https://shuja990.github.io)** has three of my projects running on the page. You're welcome to try to break them.
+**[shuja990.github.io](https://shuja990.github.io)** has four of my projects running on the page, starting with an AI planner that asks before it acts.
 
-### Worth a look
+### AI
 
-- **[domquake](https://github.com/shuja990/domquake)** shakes a web page and shows which Playwright locators fall over. [Try it in the browser](https://shuja990.github.io/domquake/) or `npm install -D domquake`.
-- **[LifePilot](https://github.com/shuja990/lifepilot-multiagent)** is a planning assistant made of several AI agents. It asks before it does anything real. [Open it](https://lifepilot-web.onrender.com)
-- **[Resume agent](https://github.com/shuja990/resume-generator)** writes a CV from your notes, and asks when it isn't sure instead of making things up.
-- **[Wallet portal](https://github.com/shuja990/badrgo-backend-engineer-task)** moves money without losing any, even when ten withdrawals arrive at once. NestJS and PostgreSQL.
-- **SmartFormBot** (private code) reads long web forms with Playwright, including questions that only appear after another answer.
-- **[PR Review](https://github.com/shuja990/pr-review-bot)** reads Bitbucket pull requests with Claude and comments on the lines that need work.
+- **[LifePilot](https://github.com/shuja990/lifepilot-multiagent)** is a team of AI agents that research, plan and check each other's work, then wait for your yes. Google ADK, Gemini, Next.js, Postgres. [Open it](https://lifepilot-web.onrender.com)
+- **[Resume agent](https://github.com/shuja990/resume-generator)** writes a CV from your notes, and asks when it isn't sure instead of making things up. Claude Agent SDK, Next.js.
+- **[PR Review](https://github.com/shuja990/pr-review-bot)** reads Bitbucket pull requests with Claude and comments on the lines that need work. Node.js, React.
+
+### Web and backend
+
+- **[Wallet portal](https://github.com/shuja990/badrgo-backend-engineer-task)** moves money without losing any, even when ten withdrawals arrive at once. NestJS, PostgreSQL, Next.js.
+- **SmartFormBot** (private code) reads long web forms, including questions that only appear after another answer. Node.js, Playwright.
+- **[domquake](https://github.com/shuja990/domquake)** is an npm package that shows which browser test locators will break before they do. [Try it in the browser](https://shuja990.github.io/domquake/)
 
 Most of my day job is in private repositories.
 
