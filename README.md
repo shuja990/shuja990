@@ -1,6 +1,8 @@
 [![Shuja Ali. I build AI agents, payment systems and real-time web apps. Four agents research, one writes the plan, another checks it, then a person says yes.](banner.png)](https://shuja990.github.io)
 
-I'm a technical lead and full-stack developer in Islamabad. I build AI agents, payment systems and real-time web apps, mostly with TypeScript, Next.js, Node.js and PostgreSQL or MongoDB.
+I'm a senior full-stack engineer in Islamabad. I build AI agents for US healthcare clients at Bitsol Technologies. Before that I led teams that built payment systems and real-time web apps.
+
+I mostly use TypeScript, Next.js, Node.js, Python, and PostgreSQL or MongoDB.
 
 **[shuja990.github.io](https://shuja990.github.io)** has four of my projects running on the page, starting with an AI planner that asks before it acts.
 
